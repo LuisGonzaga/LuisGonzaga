@@ -72,7 +72,7 @@ My recent work includes:
 
 - Building full-stack applications with Angular Standalone Components and Signals.
 - Developing APIs with ASP.NET Core and .NET 10.
-- Exploring Generative AI integration with Gemini.
+- Exploring Generative AI integration with Gemini and ChatGPT
 - Using GitHub Copilot and AI-assisted development workflows.
 - Improving application quality through integration testing.
 
