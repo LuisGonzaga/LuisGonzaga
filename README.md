@@ -33,7 +33,7 @@ Currently expanding my expertise in **Generative AI and Cloud Architecture**, co
 
 **Cloud & DevOps**
 - Microsoft Azure, AWS
-- Docker, Kubernetes
+- Docker
 - CI/CD, Cloud Observability
 
 **Testing & Quality**
@@ -71,13 +71,13 @@ I'm currently exploring the intersection of enterprise software architecture and
 My recent work includes:
 
 - Building full-stack applications with Angular Standalone Components and Signals.
-- Developing APIs with ASP.NET Core and .NET 10.
-- Exploring Generative AI integration with Gemini and ChatGPT
-- Using GitHub Copilot and AI-assisted development workflows.
+- Developing applications with ASP.NET Core and .NET 10/.NET 11, Angular 22, PostgreSQL (pgvector), RabbitMQ, and Ollama.
+- Exploring Generative AI integration with Gemini and Copilot.
 - Improving application quality through integration testing.
 
-### Featured Project
+### Featured Projects
 
+**[DocumentRAG](https://github.com/LuisGonzaga/DocumentRAG)**
 **[ProductManagement](https://github.com/LuisGonzaga/ProductManagement)**
 
 A full-stack product management application built with Angular and ASP.NET Core, featuring CRUD operations, live stock updates, low-stock alerts and integration tests.
