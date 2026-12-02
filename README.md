@@ -78,6 +78,9 @@ My recent work includes:
 ### Featured Projects
 
 **[DocumentRAG](https://github.com/LuisGonzaga/DocumentRAG)**
+
+Enterprise-grade Retrieval-Augmented Generation (RAG) platform built with .NET 11, Angular 22, PostgreSQL (pgvector), RabbitMQ, and Ollama.
+
 **[ProductManagement](https://github.com/LuisGonzaga/ProductManagement)**
 
 A full-stack product management application built with Angular and ASP.NET Core, featuring CRUD operations, live stock updates, low-stock alerts and integration tests.
